@@ -42,6 +42,16 @@ Use the native multiple-choice question tool (`ask_question` or `AskUserQuestion
 
 ## 3. Run the Session
 
+### Pre-Session Kickoff (Before Question 1)
+
+In the short chat message right before invoking Question 1, set clear expectations so the learner knows how to get the most out of the session:
+- **Explain what is about to happen**: state the mode, question count, and feedback rhythm (immediate feedback + worked examples after each item in Coach/Drill; end-only scorecard with pacing checkpoints every 15 questions and the 4 drawn scenarios in Simulation).
+- **Explain the write-in / input box shortcuts** (keep it to 3 crisp bullets):
+  - **Ask `"why?"` anytime** (or type a question into the input box) to pause for a deeper explanation with a concrete example, then resume right where you left off.
+  - **Be completely honest when guessing or unsure** — note it in the input box (e.g., `"B — guessed"` or `"not sure about this"`). Lucky guesses are tracked as *Fragile Mastery* so they still show up in your post-session review plan instead of hiding a real gap.
+  - **Type `"misclick"`** if you accidentally hit the wrong option so the question resets cleanly without penalty.
+- **Wish the learner good luck**, then immediately present Question 1.
+
 ### Interactive Question Loop (Coach, Simulation, Drill)
 
 Mirror the real Pearson VUE exam presentation so practice builds genuine exam reading stamina:
