@@ -19,7 +19,7 @@ An interactive agent skill for preparing for the **Claude Certified Architect �
 ## Repository Layout
 
 ```text
-claude-cert-exam/
+claude-architect-foundations-exam/
 ├── SKILL.md                      # Agent instructions & interactive session loop
 ├── references/
 │   ├── exam-bank.md              # 128 scenario-based questions, indices & answer key
@@ -35,23 +35,23 @@ claude-cert-exam/
 Install with the skills CLI:
 
 ```bash
-npx skills add vincentvermeire/claude-cert-exam
+npx skills add vincentvermeire/claude-architect-foundations-exam
 ```
 
-Or clone directly into your skills directory (for example `~/.claude/skills/claude-cert-exam` or `~/.agents/skills/claude-cert-exam`):
+Or clone directly into your skills directory (for example `~/.claude/skills/claude-architect-foundations-exam` or `~/.agents/skills/claude-architect-foundations-exam`):
 
 ```bash
-git clone https://github.com/vincentvermeire/claude-cert-exam.git ~/.claude/skills/claude-cert-exam
+git clone https://github.com/vincentvermeire/claude-architect-foundations-exam.git ~/.claude/skills/claude-architect-foundations-exam
 ```
 
 ## Usage
 
 Invoke the skill in your agent session:
 
-- `/claude-cert-exam` — interactive mode, length, and domain picker
-- `/claude-cert-exam simulation` — launch a 60-question, 4-scenario realistic exam simulation immediately
-- `/claude-cert-exam 20 D4` — run a 20-question Domain 4 drill
-- `/claude-cert-exam v1.2` — drill the newest v1.2 and 2026 API questions
+- `/claude-architect-foundations-exam` — interactive mode, length, and domain picker
+- `/claude-architect-foundations-exam simulation` — launch a 60-question, 4-scenario realistic exam simulation immediately
+- `/claude-architect-foundations-exam 20 D4` — run a 20-question Domain 4 drill
+- `/claude-architect-foundations-exam v1.2` — drill the newest v1.2 and 2026 API questions
 
 ## Validating the Question Bank
 

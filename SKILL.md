@@ -1,5 +1,5 @@
 ---
-name: claude-cert-exam
+name: claude-architect-foundations-exam
 description: >-
   Prepare for the Claude Certified Architect – Foundations (CCAR-F, v1.2) exam
   using a 128-question scenario bank and worked-example study guide. Use when
@@ -19,7 +19,7 @@ Read [exam-bank.md](./references/exam-bank.md) and parse all 128 questions:
 
 Load [study-guide.md](./references/study-guide.md) on demand when running **Coach Mode**, **Concept Clinic**, or the **Diagnostic Debrief** (for concrete worked examples, decision matrices, and remediation references).
 
-Skip any configuration prompt the user already answered in their invocation (e.g., `/claude-cert-exam simulation`, `/claude-cert-exam 20 D4`, or `/claude-cert-exam v1.2`).
+Skip any configuration prompt the user already answered in their invocation (e.g., `/claude-architect-foundations-exam simulation`, `/claude-architect-foundations-exam 20 D4`, or `/claude-architect-foundations-exam v1.2`).
 
 ## 2. Configure the Session
 

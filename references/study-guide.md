@@ -1,6 +1,6 @@
 # Claude Certified Architect – Foundations (CCAR-F) Study Guide (v1.2)
 
-Reference companion for `claude-cert-exam`, aligned to the **official CCAR-F Exam Guide v1.2 (December 2026)**. Load this file on demand during **Coach Mode** (for concrete worked examples), **Concept Clinic / Flash Review**, and **Post-Session Debriefs**.
+Reference companion for `claude-architect-foundations-exam`, aligned to the **official CCAR-F Exam Guide v1.2 (December 2026)**. Load this file on demand during **Coach Mode** (for concrete worked examples), **Concept Clinic / Flash Review**, and **Post-Session Debriefs**.
 
 ---
 
