@@ -1,6 +1,8 @@
-# Claude Certified Architect – Foundations (CCAR-F) Study Guide (v1.2)
+# Claude Certified Architect – Foundations (CCAR-F) Study Guide
 
-Reference companion for `claude-architect-foundations-exam`, aligned to the **official CCAR-F Exam Guide v1.2 (December 2026)**. Load this file on demand during **Coach Mode** (for concrete worked examples), **Concept Clinic / Flash Review**, and **Post-Session Debriefs**.
+Reference companion for `claude-architect-foundations-exam`, written for developers and AI engineers preparing for the **Claude Certified Architect – Foundations (CCAR-F)** exam. Load this file on demand during **Coach Mode** (for concrete worked examples), **Concept Clinic / Cram Review**, and **Post-Session Debriefs**.
+
+> **Exam Guide version:** Aligned to **CCAR-F Exam Guide v1.2 (December 2026)** and current Anthropic API & Claude Code docs. Check [Anthropic Partner Certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) to verify whether a newer Exam Guide version is available.
 
 ---
 
@@ -30,7 +32,7 @@ Nearly every scenario question tests architectural judgment against four core pr
 
 ## 2. High-Leverage Decision Matrices
 
-### A. Enforcement Ladder (D1 Tasks 1.4–1.5 & D3 Task 3.1 [v1.2])
+### A. Enforcement Ladder (D1 Tasks 1.4–1.5 & D3 Task 3.1)
 
 | Requirement Type | Mechanism | Location | Guarantee | Example |
 |---|---|---|---|---|
@@ -39,7 +41,7 @@ Nearly every scenario question tests architectural judgment against four core pr
 | Action that must run every time / compliance gate | **Hooks** (`PreToolUse` / `PostToolUse`) | `.claude/settings.json` or Agent SDK | Deterministic code | Auto-run Prettier after edits; block refunds > $500; normalize Unix timestamps |
 | Required tool ordering | Programmatic prerequisite gate / hook (or forced `tool_choice` turn 1) | Agent SDK | Deterministic | Block `process_refund` until `get_customer` returns verified ID |
 
-### B. Claude Code Filesystem & Scoping Map (D2 Task 2.4 & D3 Tasks 3.1–3.3, 3.6 [v1.2])
+### B. Claude Code Filesystem & Scoping Map (D2 Task 2.4 & D3 Tasks 3.1–3.3, 3.6)
 
 Remember: **`~/` is always the developer's personal OS home directory** (never committed to git, never shared with teammates).
 
@@ -53,7 +55,7 @@ Remember: **`~/` is always the developer's personal OS home directory** (never c
 
 <repo-root>/                         # PROJECT-SCOPED (committed to git -> shared by whole team)
 ├── CLAUDE.md                        # Universal team coding/testing standards (supports @import)
-├── REVIEW.md                        # [v1.2] Code-review-ONLY rules (what CI review flags/skips)
+├── REVIEW.md                        # Code-review-ONLY rules (what CI review flags/skips)
 ├── .mcp.json                        # Shared team MCP servers (use ${ENV_VAR} for secrets!)
 ├── .claude/
 │   ├── settings.json                # Team permissions (allow/ask/deny) & lifecycle hooks
@@ -71,7 +73,7 @@ Remember: **`~/` is always the developer's personal OS home directory** (never c
 - **MCP scoping & verification**: Precedence is **local (`~/.claude.json` per-project) > project (`.mcp.json`) > user (`~/.claude.json`)** (whole-entry override). Both `${ENV_VAR}` and `${ENV_VAR:-default}` expand in `.mcp.json`. Verify active servers and discovered tools with `/mcp` or `claude mcp list` / `claude mcp get <name>`.
 - **Settings precedence**: Managed > CLI flags > `.claude/settings.local.json` > `.claude/settings.json` > `~/.claude/settings.json`; permission rules evaluate **Deny -> Ask -> Allow** (first match wins).
 
-### C. Claude Code CI/CD CLI Flags (D3 Task 3.6 [v1.2])
+### C. Claude Code CI/CD CLI Flags (D3 Task 3.6)
 
 | Flag / File | Purpose | Common Exam Distinction |
 |---|---|---|
@@ -131,7 +133,7 @@ Remember: **`~/` is always the developer's personal OS home directory** (never c
 - **MCP Tools vs MCP Resources**: **Tools** execute actions/queries; **Resources** expose read-only content catalogs (schemas, doc hierarchies, issue summaries) accessible via `@server:protocol://path` or MCP resource listing/reading to avoid repeated ad-hoc discovery tool calls.
 - **Built-In Tools**: `Glob` = file path patterns (`**/*.test.tsx`); `Grep` = file content search (ripgrep); `Edit` requires a prior `Read` and a unique `old_string` (or `replace_all: true`); `Read` + `Write` = CCAR-F fallback when repeated identical blocks still prevent a unique anchor; explore incrementally (`Grep` entry points -> `Read` imports; for wrapper modules, list all exported/aliased names first then `Grep` each name).
 
-### G. Context Management, Escalation & Provenance (Domain 5 [v1.2])
+### G. Context Management, Escalation & Provenance (Domain 5)
 
 - **Context Preservation (4 Named Strategies: Summarization, Sliding Windows, Structured State Objects, Selective Retention)**:
   - **Structured state objects:** Pin exact amounts, dates, order IDs, and statuses in a persistent **`case_facts` block** outside summarized history.
@@ -189,7 +191,7 @@ argument-hint: "<version-tag>"
 ---
 ```
 
-### Non-Interactive CI Command with v1.2 Guardrails (Task 3.6)
+### Non-Interactive CI Command with Guardrails (Task 3.6)
 ```bash
 claude -p "Review this PR diff for security and logic bugs" \
   --permission-mode dontAsk \
@@ -201,7 +203,7 @@ claude -p "Review this PR diff for security and logic bugs" \
   --max-budget-usd 1.50
 ```
 
-### Enforced Settings (`permissions` + `PostToolUse` hook, `.claude/settings.json`, Task 3.1 [v1.2])
+### Enforced Settings (`permissions` + `PostToolUse` hook, `.claude/settings.json`, Task 3.1)
 ```json
 {
   "permissions": {

@@ -2,11 +2,11 @@
 
 > 128 scenario-based questions across 5 domains and 30 task statements | Exam Guide v1.2 (December 2026) | Passing score: 720 (scaled 100–1,000)
 >
-> *Aligned to the official Claude Certified Architect – Foundations Exam Guide (v1.2, December 2026) and current 2026 Anthropic API & Claude Code docs. Expanded from the 77-question community base (Olivier Legris, MIT) to 128 questions with balanced A–D distribution (32/32/32/32), leveled option lengths, scenario tagging (S1–S6), and full v1.2 + native Structured Outputs (`output_config.format`) coverage.*
+> *Aligned to the official Claude Certified Architect – Foundations Exam Guide (v1.2, December 2026) and current Anthropic API & Claude Code docs. Check [Anthropic Partner Certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) to confirm whether a newer Exam Guide version has been released.*
 
 ---
 
-## Exam Format (Official v1.2 Blueprint)
+## Exam Format (Official Blueprint)
 
 - **Items on real exam:** 60 scenario-based multiple-choice questions (4 options per item, single select)
 - **Structure:** 4 scenarios drawn at random from the 6 official production scenarios

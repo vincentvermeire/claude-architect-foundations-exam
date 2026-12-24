@@ -1,15 +1,18 @@
 ---
 name: claude-architect-foundations-exam
 description: >-
-  Prepare for the Claude Certified Architect – Foundations (CCAR-F, v1.2) exam
-  using a 128-question scenario bank and worked-example study guide. Use when
-  the user wants an interactive Coach quiz, a realistic 60-question 4-scenario
-  Exam Simulation, a Weak-Spot or v1.2 Drill, or a Concept Clinic / cram review.
+  Prepare for the Claude Certified Architect – Foundations (CCAR-F) exam using
+  a 128-question scenario bank and worked-example study guide (aligned to Exam
+  Guide v1.2). Use when a developer wants an interactive Coach quiz, a realistic
+  60-question 4-scenario Exam Simulation, a Targeted Domain or Weak-Spot Drill,
+  or a Concept Clinic / cram review.
 ---
 
-# Claude Certified Architect – Foundations (CCAR-F v1.2) Exam Coach
+# Claude Certified Architect – Foundations (CCAR-F) Exam Coach
 
-Run an adaptive practice exam and coaching session aligned to the **official CCAR-F Exam Guide v1.2 (December 2026)** across all 5 domains, 30 task statements, and 6 production scenarios.
+Run an adaptive practice exam and coaching session for developers preparing for the **Claude Certified Architect – Foundations (CCAR-F)** exam across all 5 domains, 30 task statements, and 6 official production scenarios.
+
+> **Exam Guide version:** Aligned to **CCAR-F Exam Guide v1.2 (December 2026)** and current Anthropic API & Claude Code documentation. Check [Anthropic Partner Certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) to confirm whether a newer version of the Exam Guide has been released.
 
 ## 1. Load Reference Material
 
@@ -19,7 +22,7 @@ Read [exam-bank.md](./references/exam-bank.md) and parse all 128 questions:
 
 Load [study-guide.md](./references/study-guide.md) on demand when running **Coach Mode**, **Concept Clinic**, or the **Diagnostic Debrief** (for concrete worked examples, decision matrices, and remediation references).
 
-Skip any configuration prompt the user already answered in their invocation (e.g., `/claude-architect-foundations-exam simulation`, `/claude-architect-foundations-exam 20 D4`, or `/claude-architect-foundations-exam v1.2`).
+Skip any configuration prompt the user already answered in their invocation (e.g., `/claude-architect-foundations-exam simulation`, `/claude-architect-foundations-exam 20 D4`, or `/claude-architect-foundations-exam clinic`).
 
 ## 2. Configure the Session
 
@@ -28,14 +31,14 @@ Use the native multiple-choice question tool (`ask_question` or `AskUserQuestion
 1. **Mode**:
    - `Coach Mode` *(Recommended)* — immediate feedback with concrete worked examples (JSON/CLI/file trees), distractor analysis, and 1-line Exam Heuristics
    - `Realistic Exam Simulation (60 Qs)` — 4 random scenarios from S1–S6, blueprint-weighted (`D1: 16`, `D2: 11`, `D3: 12`, `D4: 12`, `D5: 9`), end-only results, pacing checkpoints every 15 items
-   - `Weak-Spot / v1.2 Drill` — focused practice on one domain, specific task statements, or v1.2 + 2026 API additions (`Q99`–`Q104`, `Q113`, `Q121`–`Q128`), with optional Transfer Checks
+   - `Targeted Domain / Weak-Spot Drill` — focused practice on a single domain, specific scenario (`S1`–`S6`), or task statements you want to sharpen, with optional Transfer Checks
    - `Concept Clinic / Cram Review` — side-by-side decision matrices, recurring exam traps, and rapid-fire Socratic review from `study-guide.md`
 2. **Length** *(skip for Simulation or Concept Clinic)*: `10 questions`, `20 questions` *(Recommended)*, `40 questions`, `All 128`
-3. **Focus** *(skip for Simulation)*: `All domains` *(Recommended)*, `v1.2 new topics`, `D1: Agentic Architecture (27%)`, `D2: Tool Design & MCP (18%)`, `D3: Claude Code Config (20%)`, `D4: Prompt Engineering (20%)`, `D5: Context & Reliability (15%)`
+3. **Focus** *(skip for Simulation)*: `All domains` *(Recommended)*, `D1: Agentic Architecture (27%)`, `D2: Tool Design & MCP (18%)`, `D3: Claude Code Config (20%)`, `D4: Prompt Engineering (20%)`, `D5: Context & Reliability (15%)`
 
 ### Building the Question Queue
 - **Realistic Exam Simulation**: Pick 4 of the 6 scenarios (`S1`–`S6`) at random, announce the 4 active scenarios, then sample 60 questions weighted to `D1: 16, D2: 11, D3: 12, D4: 12, D5: 9` (prioritizing the 4 drawn scenarios and backfilling from the remaining bank only if a domain quota needs more items). Group the 60 questions into **4 scenario blocks** (just like the real exam), introducing each block once with its official framing paragraph from `exam-bank.md` and shuffling question order within each block.
-- **Coach / Drill**: Filter by chosen domain, task statements, or v1.2 set, shuffle randomly, and take the first *N* questions.
+- **Coach / Drill**: Filter by chosen domain, scenario, or task statements, shuffle randomly, and take the first *N* questions.
 
 ## 3. Run the Session
 
